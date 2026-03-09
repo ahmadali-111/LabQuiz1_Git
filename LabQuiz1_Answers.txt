@@ -1,0 +1,35 @@
+Lab Quiz 1
+
+Question 1
+
+a) git init
+b) git add .
+c) git commit -m "Initial verification artifacts"
+d) git branch -M main
+   git remote add origin https://github.com/USERNAME/LabQuiz1_Git.git
+   git push -u origin main
+
+Question 2
+
+a) git clone https://github.com/USERNAME/REPOSITORY.git
+b) git status
+c) git log
+
+Question 3
+
+Requirement 1 Defect Type:
+Ambiguity / Non-verifiable because the word "quickly" is not measurable.
+
+Requirement 2 Defect Type:
+Ambiguity / Non-verifiable because the phrase "many users" is not clearly defined.
+
+Example GitHub Issue Title:
+Requirement R1 is ambiguous – response time not defined
+
+Issue Description:
+Requirement ID: R1
+Defect Type: Ambiguity
+
+The requirement states that the system should respond quickly to user requests.
+The term "quickly" is vague and should be replaced with a measurable value
+such as "within 2 seconds".
